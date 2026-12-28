@@ -1,0 +1,6 @@
+{
+  "name": "Video Scroll Test",
+  "description": "Minimal full-screen forward and reverse scroll-triggered video playback test.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
